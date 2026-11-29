@@ -1,0 +1,47 @@
+{
+  "project_name": "Mekong Delta Salinity Intrusion Forecasting",
+  "model_architecture": "Hybrid Two-Stage (XGBoost Classifier + XGBoost Regressor)",
+  "threshold_salinity_ppt": 0.5,
+  "features": [
+    "latitude",
+    "longitude",
+    "TanChau_WL_Anomaly",
+    "Dist_to_TanChau",
+    "TanChau_WL_Lag7",
+    "TanChau_WL_Mean",
+    "TanChau_WL_Lag3",
+    "TanChau_WL_Rolling_Std7",
+    "Z.Elev",
+    "TanChau_WL_Lag2",
+    "TanChau_WL_Lag5",
+    "TanChau_WL_Lag1",
+    "TanChau_WL_Rolling_Max7",
+    "TanChau_WL_Rolling_Mean7",
+    "Interaction_Sea_TanChau",
+    "Dist_to_Sea_Nearest",
+    "TSS",
+    "TanChau_WL_Lag4"
+  ],
+  "best_classifier_params": {
+    "n_estimators": 161,
+    "max_depth": 3,
+    "learning_rate": 0.11001096317735747,
+    "subsample": 0.8951376296749299,
+    "colsample_bytree": 0.8408767982815395,
+    "scale_pos_weight": 1.348277545884964
+  },
+  "best_regressor_params": {
+    "n_estimators": 194,
+    "max_depth": 7,
+    "learning_rate": 0.05395030966670229,
+    "subsample": 0.8394633936788146,
+    "colsample_bytree": 0.6624074561769746
+  },
+  "performance_metrics": {
+    "balanced_accuracy": 0.9028,
+    "mcc_score": 0.804,
+    "r2_score": 0.714,
+    "mae_ppt": 2.2351,
+    "rmse_ppt": 4.7987
+  }
+}
